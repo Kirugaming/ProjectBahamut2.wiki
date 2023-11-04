@@ -5,7 +5,7 @@
 * ✓ Project setup window
 * ✓ Projects
 * ✓ Project file explorer window
-* map geometry maker
+* map geometry maker - to be created in blender for now
 * lighting
 * collision
 * physics
