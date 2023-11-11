@@ -10,3 +10,4 @@
 * collision
 * physics
 * scripting
+* Running game when press button instead of always running game
